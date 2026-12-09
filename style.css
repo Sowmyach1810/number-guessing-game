@@ -1,0 +1,82 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    margin: 15px 0;
+    font-size: 17px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 17px;
+    text-align: center;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #5265c5;
+}
+
+#message {
+    margin-top: 20px;
+    color: #764ba2;
+    min-height: 28px;
+}
+
+#playAgainBtn {
+    background: #28a745;
+    display: none;
+}
+
+#playAgainBtn:hover {
+    background: #218838;
+}
+
+#attempts {
+    font-weight: bold;
+    color: #333;
+}
